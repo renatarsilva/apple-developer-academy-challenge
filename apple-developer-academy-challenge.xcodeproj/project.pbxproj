@@ -16,6 +16,21 @@
 			path = "apple-developer-academy-challenge";
 			sourceTree = "<group>";
 		};
+		F9B92C192EC7646100B2A28C /* Views */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F9B92C232EC7742A00B2A28C /* ViewModels */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F9B92C272EC7748200B2A28C /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +47,9 @@
 		F9B92C012EC75FD500B2A28C = {
 			isa = PBXGroup;
 			children = (
+				F9B92C272EC7748200B2A28C /* Models */,
+				F9B92C232EC7742A00B2A28C /* ViewModels */,
+				F9B92C192EC7646100B2A28C /* Views */,
 				F9B92C0C2EC75FD500B2A28C /* apple-developer-academy-challenge */,
 				F9B92C0B2EC75FD500B2A28C /* Products */,
 			);
@@ -62,6 +80,9 @@
 			);
 			fileSystemSynchronizedGroups = (
 				F9B92C0C2EC75FD500B2A28C /* apple-developer-academy-challenge */,
+				F9B92C192EC7646100B2A28C /* Views */,
+				F9B92C232EC7742A00B2A28C /* ViewModels */,
+				F9B92C272EC7748200B2A28C /* Models */,
 			);
 			name = "apple-developer-academy-challenge";
 			packageProductDependencies = (

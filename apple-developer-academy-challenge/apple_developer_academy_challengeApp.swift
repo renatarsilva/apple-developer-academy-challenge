@@ -11,7 +11,7 @@ import SwiftUI
 struct apple_developer_academy_challengeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }

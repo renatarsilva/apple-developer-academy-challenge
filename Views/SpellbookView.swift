@@ -8,11 +8,30 @@
 import SwiftUI
 
 struct SpellbookView: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
-    }
-}
+    @ObservedObject var vm: MageViewModel
 
-#Preview {
-    SpellbookView()
+    var body: some View {
+        ScrollView {
+            VStack(spacing: 16) {
+                ForEach(vm.spellbook) { spell in
+                    VStack(alignment: .leading, spacing: 6) {
+                        Text(spell.name)
+                            .font(.title2.bold())
+                        Text(spell.element)
+                            .font(.subheadline)
+                            .foregroundColor(.purple)
+                        Text("Mana Cost: \(spell.manaCost)")
+                            .font(.caption)
+                            .foregroundColor(.gray)
+                    }
+                    .padding()
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .background(Color(.secondarySystemBackground))
+                    .cornerRadius(12)
+                }
+            }
+            .padding()
+        }
+        .navigationTitle("Spellbook")
+    }
 }
